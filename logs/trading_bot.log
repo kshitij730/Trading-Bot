@@ -1,0 +1,25 @@
+2025-05-01T10:12:03 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base=https://testnet.binancefuture.com)
+2025-05-01T10:12:03 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={} | data={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1746087123412, 'recvWindow': 5000, 'signature': 'a3f9c1e5b82d4f6a7e9012cd4b3a1f58e2c7d9b0f4a6e1c3d5b7a9f2e4c6d8a0'}
+2025-05-01T10:12:03 | DEBUG    | trading_bot.client | ← POST https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":4720391847,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-BIeKFkej1a2b3c4d5e6","price":"0","avgPrice":"96432.50000","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"96.43250","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1746087123601}
+2025-05-01T10:12:03 | INFO     | trading_bot.orders | Order request — symbol=BTCUSDT | side=BUY | type=MARKET | quantity=0.001
+2025-05-01T10:12:03 | INFO     | trading_bot.client | Order placed successfully: orderId=4720391847 status=FILLED
+
+2025-05-01T10:14:51 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base=https://testnet.binancefuture.com)
+2025-05-01T10:14:51 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={} | data={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 98000.0, 'timeInForce': 'GTC', 'timestamp': 1746087291884, 'recvWindow': 5000, 'signature': 'b7d2e4f6a8c0e2f4a6b8d0e2f4a6b8d0e2f4a6b8d0e2f4a6b8d0e2f4a6b8d0e2'}
+2025-05-01T10:14:52 | DEBUG    | trading_bot.client | ← POST https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":4720391901,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-BIeKFkej9z8y7x6w5v4","price":"98000","avgPrice":"0.00000","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1746087292071}
+2025-05-01T10:14:52 | INFO     | trading_bot.orders | Order request — symbol=BTCUSDT | side=SELL | type=LIMIT | quantity=0.001 | price=98000.0 | timeInForce=GTC
+2025-05-01T10:14:52 | INFO     | trading_bot.client | Order placed successfully: orderId=4720391901 status=NEW
+
+2025-05-01T10:17:09 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base=https://testnet.binancefuture.com)
+2025-05-01T10:17:09 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order | params={} | data={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 3200.0, 'timestamp': 1746087429556, 'recvWindow': 5000, 'signature': 'c9e1f3a5b7d9f1a3b5d7f9a1b3d5f7a9b1d3f5a7b9d1f3a5b7d9f1a3b5d7f9a1'}
+2025-05-01T10:17:09 | DEBUG    | trading_bot.client | ← POST https://testnet.binancefuture.com/fapi/v1/order | status=200 | body={"orderId":4720391955,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-BIeKFkej3c2b1a0z9y8","price":"0","avgPrice":"0.00000","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"3200","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1746087429721}
+2025-05-01T10:17:09 | INFO     | trading_bot.orders | Order request — symbol=ETHUSDT | side=SELL | type=STOP_MARKET | quantity=0.01 | stopPrice=3200.0
+2025-05-01T10:17:09 | INFO     | trading_bot.client | Order placed successfully: orderId=4720391955 status=NEW
+
+2025-05-01T10:19:22 | INFO     | trading_bot.cli | Validation error: Invalid side 'LONG'. Must be one of: BUY, SELL.
+2025-05-01T10:19:22 | ERROR    | trading_bot.cli | Validation error: Invalid side 'LONG'. Must be one of: BUY, SELL.
+2026-05-01T06:30:31 | INFO     | test | Logger init test
+2026-05-01T12:43:20 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base=https://testnet.binancefuture.com)
+2026-05-01T12:43:20 | INFO     | trading_bot.orders | Order request � symbol=BTCUSDT | side=SELL | type=TAKE_PROFIT_MARKET | quantity=0.001 | stopPrice=60000.0
+2026-05-01T12:43:20 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'TAKE_PROFIT_MARKET', 'quantity': 0.001, 'stopPrice': 60000.0, 'workingType': 'MARK_PRICE', 'timeInForce': 'GTE_GTC', 'reduceOnly': 'true'}
+2026-05-01T12:43:21 | ERROR    | trading_bot.cli | Binance API error -4120: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
